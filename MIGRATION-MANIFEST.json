@@ -1,0 +1,16 @@
+{
+  "destination": "WellyngtonMolinari/Gaming-Community",
+  "visibility": "private",
+  "source_repositories": [
+    "kagbrasil-emotes",
+    "Zombies_RebornBR",
+    "GuiaKAGmods",
+    "Mod-Cavaleiro-Sanguinario",
+    "KillsTracker",
+    "KAGBrasilRanking",
+    "MapasBR",
+    "XDZombiesKAGMOD"
+  ],
+  "source_repositories_not_found_or_unavailable": [],
+  "history": "git subtree import without --squash"
+}
