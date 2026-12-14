@@ -1,22 +1,27 @@
-# Gaming-Community - Project Catalog
+# Gaming Community — Catálogo de Projetos
 
-Project index for the Gaming-Community repository.
+Repositório privado com ferramentas, conteúdo e modificações voltadas à comunidade de King Arthur's Gold (KAG).
 
-## Projects
+## Projetos e recursos
 
-| Project | Description |
-|---|---|
-| [GuiaKAGmods](projects/GuiaKAGmods/) | Project directory |
-| [KAGBrasilRanking](projects/KAGBrasilRanking/) | Project directory |
-| [KillsTracker](projects/KillsTracker/) | Project directory |
-| [MapasBR](projects/MapasBR/) | Project directory |
-| [Mod-Cavaleiro-Sanguinario](projects/Mod-Cavaleiro-Sanguinario/) | Project directory |
-| [XDZombiesKAGMOD](projects/XDZombiesKAGMOD/) | Project directory |
-| [Zombies_RebornBR](projects/Zombies_RebornBR/) | Project directory |
-| [kagbrasil-emotes](projects/kagbrasil-emotes/) | Project directory |
+| Projeto | Descrição baseada nos arquivos | Estágio / observações |
+|---|---|---|
+| **KAGBrasilRanking** | Página de ranking com kills, deaths e KDR, atualização em tempo real e Firebase Realtime Database. | **Demonstração publicada**: [abrir ranking](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
+| **GuiaKAGmods** | Website estático com orientações e recursos para mods de KAG. | **Guia publicado**: [abrir tutorial](https://wellyngtonmolinari.github.io/GuiaKAGmods/). |
+| **Mod-Cavaleiro-Sanguinario** | Mod que altera/buffa a classe Cavaleiro. | Mod para instalação no ambiente do jogo; instruções no README. |
+| **XDZombiesKAGMOD** | Conteúdo de mod com entidades, mapas, regras e scripts para modo Zombies. | Conteúdo de jogo; requer instalação e teste no KAG. |
+| **Zombies_RebornBR** | Conjunto de entidades, mapas, regras e carregadores de mapa para modo Zombies. | Conteúdo de jogo; requer instalação e teste no KAG. |
+| **MapasBR** | Coleção de mapas e configuração de mapcycle para servidor KAG. | Recursos de servidor; validar compatibilidade com a versão do jogo. |
+| **KillsTracker** | Diretório de regras/scripts relacionado ao acompanhamento de kills. | Requer inspeção e teste dentro do servidor. |
+| **kagbrasil-emotes** | Coleção de emotes para uso na comunidade/jogo. | Pacote de recursos; validar instalação no cliente/servidor. |
 
-## Notes
+## Tecnologias e formatos
 
-- Original project folders are preserved.
-- Migration manifests and Git history remain unchanged.
-- Consult each project directory for its own documentation.
+- HTML, CSS e JavaScript para páginas de apoio.
+- Firebase Realtime Database para sincronização do ranking.
+- Scripts, regras, mapas, entidades e recursos próprios do ambiente King Arthur's Gold.
+
+## Observações
+
+- A demonstração do ranking é pública; o código-fonte e os demais projetos permanecem neste repositório privado.
+- Mods, mapas e regras não são aplicações web independentes: precisam ser instalados e testados no ambiente do jogo.
