@@ -1,6 +1,6 @@
 # Gaming Community — Catálogo de Projetos
 
-Repositório privado com ferramentas, conteúdo e modificações voltadas à comunidade de King Arthur's Gold (KAG).
+Repositório público com ferramentas, conteúdo e modificações voltadas à comunidade de King Arthur's Gold (KAG).
 
 ## Projetos e recursos
 
@@ -23,5 +23,5 @@ Repositório privado com ferramentas, conteúdo e modificações voltadas à com
 
 ## Observações
 
-- A demonstração do ranking é pública; o código-fonte e os demais projetos permanecem neste repositório privado.
+- A demonstração do ranking é pública; o código-fonte e os demais projetos permanecem neste repositório público.
 - Mods, mapas e regras não são aplicações web independentes: precisam ser instalados e testados no ambiente do jogo.
