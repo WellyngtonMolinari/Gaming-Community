@@ -7,6 +7,7 @@ Repositório público com ferramentas, conteúdo e modificações voltadas à co
 | Projeto | Descrição baseada nos arquivos | Estágio / observações |
 |---|---|---|
 | **KAGBrasilRanking** | Página de ranking com kills, deaths e KDR, atualização em tempo real e Firebase Realtime Database. | **Demonstração publicada**: [abrir ranking](https://wellyngtonmolinari.github.io/KAGBrasilRanking/). |
+| **KAG-TCPR-DeathKill-Tracker** | Ferramenta Python que conecta ao protocolo TCPR de um servidor KAG, interpreta eventos de abates/mortes e atualiza estatísticas no Firebase para alimentar o ranking. | **Ferramenta complementar ao KAGBrasilRanking**; depende de servidor, credencial Firebase e configuração local. |
 | **GuiaKAGmods** | Website estático com orientações e recursos para mods de KAG. | **Guia publicado**: [abrir tutorial](https://wellyngtonmolinari.github.io/GuiaKAGmods/). |
 | **Mod-Cavaleiro-Sanguinario** | Mod que altera/buffa a classe Cavaleiro. | Mod para instalação no ambiente do jogo; instruções no README. |
 | **XDZombiesKAGMOD** | Conteúdo de mod com entidades, mapas, regras e scripts para modo Zombies. | Conteúdo de jogo; requer instalação e teste no KAG. |
